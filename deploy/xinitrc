@@ -1,0 +1,5 @@
+#!/bin/sh
+# Copy to ~/.xinitrc (chmod +x). Used on Raspberry Pi OS Lite, which has no desktop.
+xset s off; xset s noblank; xset -dpms
+# Restart the app if it crashes; Esc (clean exit, code 0) drops back to the console
+while true; do "$HOME/freezetag/run.sh" && break; sleep 3; done

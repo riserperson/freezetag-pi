@@ -1,0 +1,2 @@
+requests==2.34.2
+# On the Pi, install requirements-pi.txt instead (adds the PN532 libraries)

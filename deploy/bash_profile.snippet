@@ -1,0 +1,7 @@
+# Append to ~/.bash_profile (Raspberry Pi OS Lite).
+# If ~/.bash_profile is new, put this line first so ~/.profile still runs:
+#   [ -f ~/.profile ] && . ~/.profile
+# FreezeTag kiosk: start X on the physical console only, not over SSH
+if [ -z "$DISPLAY" ] && [ "$(tty)" = "/dev/tty1" ]; then
+  exec startx -- -nocursor
+fi
